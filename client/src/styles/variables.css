@@ -1,0 +1,54 @@
+:root {
+  --clr-primary-1: #ffffff;
+  --clr-primary-2: #f0f6ff;
+  --clr-primary-3: #cbd5e1;
+  --clr-primary-4: #021431;
+  --clr-primary-5: #057aff;
+  --clr-primary-6: #0069e0;
+  --clr-primary-7: #c149ad;
+  --clr-primary-8: #ab3b98;
+  --clr-primary-txt: #394e6a;
+  --clr-secondary-1: #272935;
+  --clr-secondary-2: #181920;
+  --clr-secondary-3: #414558;
+  --clr-secondary-4: #45464a;
+  --clr-secondary-5: #ff7ac6;
+  --clr-secondary-6: #ff57b6;
+  --clr-secondary-7: #ffb86b;
+  --clr-secondary-8: #ffa647;
+  --clr-secondary-txt: #f8f8f2;
+  --max-width: 1300px;
+  --fixed-width: 600px;
+  --radius: 0.4rem;
+  --transition: all 0.3s linear;
+  --light-shadow: 0 5px 15px rgba(255, 255, 255, 0.5);
+  --dark-shadow: 0 5px 15px rgba(0, 0, 0, 0, 0.5);
+  --light-shadow-hover: 0 5px 15px rgba(255, 255, 255, 0.3);
+  --dark-shadow-hover: 0 5px 15px rgba(0, 0, 0, 0, 0.3);
+}
+
+.light-theme {
+  --clr-bcg: var(--clr-primary-1);
+  --clr-txt: var(--clr-primary-txt);
+  --clr-bcg-nav: var(--clr-primary-2);
+  --clr-bcg-btn: var(--clr-primary-5);
+  --clr-bcg-btn-hover: var(--clr-primary-6);
+  --clr-bcg-link-hover: var(--clr-primary-3);
+  --clr-bcg-reset: var(--clr-primary-7);
+  --clr-bcg-reset-hover: var(--clr-primary-8);
+  --shadow: var(--dark-shadow);
+  --shadow-hover: var(--dark-shadow-hover);
+}
+
+.dark-theme {
+  --clr-bcg: var(--clr-secondary-1);
+  --clr-txt: var(--clr-secondary-txt);
+  --clr-bcg-nav: var(--clr-secondary-2);
+  --clr-bcg-btn: var(--clr-secondary-5);
+  --clr-bcg-btn-hover: var(--clr-secondary-6);
+  --clr-bcg-link-hover: var(--clr-secondary-4);
+  --clr-bcg-reset: var(--clr-secondary-7);
+  --clr-bcg-reset-hover: var(--clr-secondary-8);
+  --shadow: var(--light-shadow);
+  --shadow-hover: var(--light-shadow-hover);
+}
